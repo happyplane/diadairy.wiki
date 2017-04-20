@@ -2,7 +2,7 @@
 
 Here resides my learning process described step by step in the following form:
 
-_Step #. Time took to accomplish in hourglass icons, one icon == 5 minutes. Action and result description._
+_Step #. `Time took to accomplish in hourglass icons, one icon == 5 minutes` Action and result description._
 * _Support material references list._
 
 # v0.0.1
