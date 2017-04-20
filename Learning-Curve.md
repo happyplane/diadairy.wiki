@@ -1,5 +1,6 @@
 # Intro
 
 Here resides my learning process described step by step in the following form:
+
 `Time took to accomplish in hourglass icons, one icon == 5 minutes. Action and result description.`
-`Support material references list.`
+    `Support material references list.`
